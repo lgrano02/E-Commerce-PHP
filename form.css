@@ -1,0 +1,735 @@
+body{
+    background-color: white;
+}
+
+header{
+    height:100px;
+    border: solid cornflowerblue 2px;
+}
+
+.head img{
+    margin: 0px 0px 5px 5px;
+    float: left;
+    width: 200px;
+}
+
+#title{
+    padding: 0px 0 0 250px;
+    display: block;
+    font-size: 30px;
+    font-family: cursive;
+    color: cornflowerblue;
+    margin-top: 5px;
+}
+
+.head em{
+    display: block;
+    padding: 0 0 0px 250px;
+    color: black;
+}
+
+.navbar {
+    background-color: cornflowerblue;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+}
+
+.navbar > a, 
+.navbar > .subnav, 
+.navbar > #user-div-account {
+    float: none !important; 
+}
+
+.subnav {
+    display: block;
+}
+
+
+#user-div-account {
+    margin-left: auto; 
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.user-logged-text {
+    color: white !important;
+    text-decoration: none;
+    padding: 14px 16px;
+    font-weight: bold;
+}
+
+.subnav-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    z-index: 1000;
+    min-width: 160px;
+}
+
+.products {
+    box-shadow: 0 4px 8px 0 cornflowerblue;
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    float: left;
+    padding-top: 10px;
+    width: 400px;
+    margin-left: 60px;
+    background-color: white;
+    margin-top: 20px;
+}
+
+.service1 {
+    box-shadow: 0 4px 8px 0 cornflowerblue;
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    padding-top: 10px;  
+    width: 400px;
+    margin-top: 400px;
+    background-image: url(server.png);  
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    -moz-background-size: cover;
+    -webkit-background-size: cover; 
+    background-size: cover;
+    color: white;
+} 
+
+.service2 {
+    box-shadow: 0 4px 8px 0 cornflowerblue;
+    max-width: 300px;
+    margin: auto;
+    text-align: center;     
+    font-family: arial;
+    padding-top: 10px;
+    width: 400px;
+    margin-bottom: -300px;
+    background-image: url(server.png);  
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    -moz-background-size: cover;
+    -webkit-background-size: cover;
+    background-size: cover;
+    color: white;
+}
+
+.productsn {
+    box-shadow: 0 4px 8px 0 cornflowerblue;
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    float: left;
+    padding-top: 10px;
+    width: 400px;
+    margin-left: 60px;
+    background-color: white;
+    margin-top: 20px;
+}
+  
+.productsi {
+    box-shadow: 0 4px 8px 0 cornflowerblue;
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    float: left;
+    padding-top: 10px;
+    width: 400px;
+    margin-left: 60px;
+    background-color: white;
+    margin-top: 20px;
+}
+
+.prezzoa {
+    color: red;
+    font-size: 22px;
+    font-family: cursive;
+    font-weight: 800;
+}
+
+.prezzoi {
+    color: skyblue;
+    font-size: 22px;
+    font-family: cursive;
+    font-weight: 800;
+}
+
+.prezzon {
+    color: lightgreen;
+    font-size: 22px;
+    font-family: cursive;
+    font-weight: 800;
+}
+
+.text {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+}
+
+.tits1{
+    font-size: xx-large;
+}
+
+.tits2{
+    font-size: xx-large;
+}
+
+.products img{
+    height: 150px;
+}
+
+.service1 img{
+    height: 150px;
+}
+
+.service2 img{
+    height: 150px;
+}
+
+.productsn img{
+    height: 150px;
+}
+
+.productsi img{
+    height: 150px;
+}
+  
+.products button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.service1 button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: black;
+    background-color: white;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.service2 button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: black;
+    background-color: white;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.buttons1{
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.buttons2{
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.buttonss1{
+    text-decoration: none;
+    border: none;
+    outline: 0;
+    padding: 13px;
+    color: cornflowerblue;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.buttonss2{
+    text-decoration: none;
+    border: none;
+    outline: 0;
+    padding: 13px;
+    color: cornflowerblue;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.service1 button:hover {
+    opacity: 0,8;
+    background-color: black;
+    color: white;
+}
+
+.service2 button:hover {
+    opacity: 0,8;
+    background-color: black;
+    color: white;
+}
+  
+.products button:hover {
+    opacity: 0,8;
+    background-color: cornflowerblue;
+    color: black;
+}
+
+.productsn button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+  
+.productsn button:hover {
+    opacity: 0,8;
+    background-color: lightgreen;
+    color: black;
+}
+
+.productsi button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+  
+.productsi button:hover {
+    opacity: 0,8;
+    background-color: skyblue;
+    color: black;
+}
+
+@media screen and (max-width: 600px) {
+    .products,.nav {
+        width: 100%;
+        margin-top: 0;
+    }
+    .content h1{
+        padding: 15px 0 0 250px;
+        font-size: 20px;
+    }
+    header{
+        height:100px;
+        border: solid cornflowerblue 2px;
+    }
+}
+
+.cont {
+    border-radius: 5px;
+    background-color: cornflowerblue;
+    padding: 33px;
+    margin-top: 70px;
+}
+
+.contl {
+    border-radius: 5px;
+    background-color: cornflowerblue;
+    padding: 33px;
+    margin-top: 150px;
+}
+
+
+input[type=password], input[type=text], input[type=email], input[type=date], input[type=tel] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 4px;
+    resize: vertical;
+    appearance: none;
+}
+
+label {
+    padding: 10px 12px 12px 0;
+    display: inline-block;
+}
+
+input[type=submit] {
+    background-color: black;
+    color:white;
+    width: 100%;
+    padding: 12px;
+    resize: vertical;
+    font-size: 25px;
+    font-family: fantasy;
+    border:none;
+}
+
+input[type=submit]:hover {
+    background-color: white;
+    color: black;
+    opacity: 0,8;
+}
+
+@media screen and (max-width: 600px) {
+    .testo, .texted, input[tyoe=submit] {
+        width: 100%;
+        margin-top: 5px;
+    }
+}
+
+#tform{
+    float: left;
+    text-align: center;
+    font-family: cursive;
+    color: black;
+    margin-left: 10px;
+    margin-top: -100px;
+}
+
+#testo{
+    color: rgb(136, 25, 25);
+    font-family: sans-serif;
+}
+
+.b2 {
+    background-color: white;
+}
+
+.img2 {
+    height: 15%;
+    display: block;
+    margin-top: -35px;
+    border: 6px solid black; 
+}
+
+.imgisc{
+    float:left;
+}
+
+#amd{
+    color: red;
+    font-size: xx-large;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#intel{
+    color: skyblue;
+    font-size: xx-large;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+#nvidia{
+    color: lightgreen;
+    font-size: xx-large;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+.social{
+    text-align: right;
+    margin-right: 50px;
+    margin-top: -410px;
+}
+
+.namei{
+    color: skyblue;
+    text-transform: uppercase;
+}
+
+.namea{
+    color: red;
+    text-transform: uppercase;
+}
+
+.namen{
+    color: lightgreen;
+}
+
+.int{
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: cornflowerblue;
+}
+
+.contatti{
+    text-align: left;
+    float: left;
+}
+
+.textcont{
+    color: cornflowerblue;
+}
+
+.scegliere{
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-bottom: -310px;
+    margin-top: 100px;
+
+}
+
+.performante{
+    float: left;
+    padding-right: 400px;
+}
+
+.semplice{
+    float: left;
+    padding-right: 350px;
+}
+
+#titscegliere{
+    text-align: center;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: solid;
+    margin-top: 60px;
+    margin-bottom: 50px;
+    color: cornflowerblue;
+    font-size: xx-large;
+}
+
+.svg1{
+    width: 500px;
+    height: 250px;
+    margin-left: 950px;
+    margin-top: 150px;
+}
+
+.descompeng1{
+    max-width: 600px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: cornflowerblue;
+}
+
+.descompeng2{
+    max-width: 400px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: cornflowerblue;
+    margin-left: 50px;
+}
+
+.descompeng3{
+    max-width: 400px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: cornflowerblue;
+    margin-left: 50px;
+}
+
+.IaaS{
+    max-width: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: cornflowerblue;
+}
+
+.Cengine{
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.compeng{
+    margin-top: -350px;
+    margin-left: 50px;
+}
+
+.perchecenginetit{
+    max-width: 400px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 200px;
+    margin-left: 50px;
+}
+
+.perchecenginetext{
+    max-width: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 50px;
+}
+
+.iaasimage{
+    margin-top: -470px;
+    margin-left: 1000px;
+}
+
+#container { 
+    width: 700px; 
+    margin: 150px auto; 
+    background-color: #eee; 
+    overflow: hidden; 
+} 
+  
+#main { 
+    width: 490px; 
+    float: left; 
+} 
+  
+#sidebar { 
+    width: 200px; 
+    float: left; 
+}
+
+table {
+    border-spacing: 1;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    margin-top: 50px;
+    }
+      
+table * {
+    position: relative;
+}
+
+table td, table th {
+    padding-left: 8px;
+}
+
+table thead tr {
+    height: 60px;
+    background:cornflowerblue;
+    font-size: 16px;
+}
+
+table tbody tr {
+    height: 48px;
+    border-bottom: 1px solid #E3F1D5;
+}
+
+table tbody tr:last-child {
+    border: 0;
+}
+
+table td, table th {
+    text-align: left;
+}
+
+table td.l, table th.l {
+    text-align: right;    
+}
+
+table td.c, table th.c {
+    text-align: center;
+}
+
+table td.r, table th.r {
+    text-align: center;
+}
+      
+@media screen and (max-width: 35.5em) {
+    table {
+    display: block;
+}
+
+table > *, table tr, table td, table th {
+    display: block;
+}
+
+table thead {
+    display: none;
+}
+
+table tbody tr {
+    height: auto;
+    padding: 8px 0;
+}
+
+table tbody tr td {
+    padding-left: 45%;
+    margin-bottom: 12px;
+}
+
+table tbody tr td:last-child {
+    margin-bottom: 0;
+}
+
+table tbody tr td:before {
+    position: absolute;
+    font-weight: 700;
+    width: 40%;
+    left: 10px;
+    top: 0;
+}
+
+table tbody tr td:nth-child(1):before {
+    content: "Code";
+}
+
+table tbody tr td:nth-child(2):before {
+    content: "Stock";
+}
+
+table tbody tr td:nth-child(3):before {
+    content: "Cap";
+}
+
+table tbody tr td:nth-child(4):before {
+    content: "Inch";
+}
+
+table tbody tr td:nth-child(5):before {
+    content: "Box Type";
+}
+}
+ 
+.fproc{
+    margin-top: 400px;
+}
+
+.fvid{
+    margin-top: 600px;
+}
+
+.fram{
+    margin-top: 600px;
+}
+
+.fmad{
+    margin-top: 600px;
+}
+
+.comearrivare{
+    display: inline;
+    float: center;
+}
+
+.social{
+    margin-top: 10px;
+}
+
+.textfoot{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    color:cornflowerblue;
+    text-align: center;
+}
+
+.wrapper-9cd199b9cc5410cd3b1ad21cab2e54d3{
+    text-align: center;
+}
+
